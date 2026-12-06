@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   /* config options here */
 
   images: {
+    unoptimized: true,  //only for vercel image-optmizaion limit
+
     remotePatterns: [
       {
         protocol: "https",
